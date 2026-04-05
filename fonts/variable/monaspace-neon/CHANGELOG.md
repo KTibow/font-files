@@ -1,5 +1,2 @@
 # Changelog
-
-## 5.0.0
-
-Initial release as variable font.
+See the [Fontsource CHANGELOG.md](https://github.com/fontsource/fontsource/blob/main/CHANGELOG.md).
